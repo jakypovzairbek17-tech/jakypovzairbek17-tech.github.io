@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jakypovzairbek17-tech.github.io/ELDIK.KG/sitemap.xml
